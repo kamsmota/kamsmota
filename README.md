@@ -2,9 +2,9 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Archivo+Black&size=30&pause=1000&color=c1d7d9&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Kams+%3A)" />
 
-<br><br>
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/kamsmota/kamsmota/main/redvinyl.gif" width="450" alt="Vinyl spinning"/>
+<img src="https://github.com/kamsmota/kamsmota/blob/main/redvinyl.gif?raw=true" width="450" alt="Vinyl">
 
 </div>
 
