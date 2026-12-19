@@ -16,33 +16,6 @@
 ![GitHub streak](https://streak-stats.demolab.com?user=kamsmota&hide_border=true&background=490717&ring=C45B78&fire=E4879E&currStreakLabel=C2D5D6&sideLabels=C2D5D6&currStreakNum=C2D5D6&sideNums=C2D5D6&dates=C45B78)
 
 </div>
-
-<div align="center">
- <img src="https://raw.githubusercontent.com/kamsmota/kamsmota/output/github-contribution-grid-snake-matrix.svg" />
-</div>
-
-<br>
-
-## 💻 Most Used Languages
-
-<div align="center">
-  <img
-    src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
-    alt="HTML5"
-  />
-  <img
-    src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"
-    alt="CSS3"
-  />
-  <img
-    src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
-    alt="JavaScript"
-  />
-  <img
-    src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"
-    alt="Python"
-  />
-</div>
 <br>
 
 <div align="center">
