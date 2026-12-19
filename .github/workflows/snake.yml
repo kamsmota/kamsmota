@@ -1,3 +1,4 @@
+
 name: Generate Snake
 
 on:
@@ -19,7 +20,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake-matrix.svg?color_snake=%235C0902&color_dots=%232B0805,%235C0902,%23862016,%23B84432,%23E58A78
+            dist/github-contribution-grid-snake-matrix.svg?color_snake=%23C2D5D6&color_dots=%2326040B,%23490717,%23710D2B,%23A52D4D,%23C45B78
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v4
