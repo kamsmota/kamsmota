@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://github.com/kamsmota/kamsmota/blob/main/redvinyl.gif?raw=true" width="450" alt="Vinyl">
+<img src="https://github.com/kamsmota/kamsmota/blob/main/redvinyl.gif?raw=true" width="250" alt="Vinyl">
 
 </div>
 
