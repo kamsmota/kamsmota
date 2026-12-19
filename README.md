@@ -3,11 +3,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Archivo+Black&size=30&pause=1000&color=c1d7d9&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Kams+%3A)" />
 
 <div align="center">
-
-<img src ="https://github.com/kamsmota/kamsmota/blob/main/star.png?raw=true" width="100" alt="Star">
 <img src="https://github.com/kamsmota/kamsmota/blob/main/redvinyl.gif?raw=true" width="250" alt="Vinyl">
-<img src ="https://github.com/kamsmota/kamsmota/blob/main/star.png?raw=true" width="100" alt="Star">
-
 </div>
 
 ---
