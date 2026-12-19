@@ -1,10 +1,18 @@
-<h1 align="center">Welcome! I'm Kams :)</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Currently a 42 student ⭐</strong>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Archivo+Black&size=30&pause=1000&color=c1d7d9&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Kams+%3A)" />
+</a>
 
-<br>
+<br><br>
+
+<img src="./redvinyl.gif" width="450" alt="Red vinyl spinning">
+
+<br><br>
+
+---
+</div>
+```
 
 ## 🐍 Contribution Snake
 
