@@ -4,7 +4,9 @@
 
 <div align="center">
 
+<img src ="https://github.com/kamsmota/kamsmota/blob/main/star.png?raw=true" width="100" alt="Star">
 <img src="https://github.com/kamsmota/kamsmota/blob/main/redvinyl.gif?raw=true" width="250" alt="Vinyl">
+<img src ="https://github.com/kamsmota/kamsmota/blob/main/star.png?raw=true" width="100" alt="Star">
 
 </div>
 
