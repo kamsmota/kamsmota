@@ -14,11 +14,7 @@
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/kamsmota/kamsmota/output/github-contribution-grid-snake-matrix.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+ <img src="https://raw.githubusercontent.com/kamsmota/kamsmota/output/github-contribution-grid-snake-matrix.svg" />
 </div>
 
 <br>
